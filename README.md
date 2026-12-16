@@ -102,7 +102,7 @@ streamlit run apps/search_demo/Home.py
 | Elastic 9 | 9.5.x | 9.x track of Elastic Single |
 | Elastic ML 9 | 9.5.x | 9.x track of Elastic ML (Day 4) |
 | OpenSearch | 2.19.x | Open-source comparison stack |
-| OpenSearch 3 | 3.9.x | Next-gen OpenSearch 2-node stack |
+| OpenSearch 3 | 3.10.x | Next-gen OpenSearch 2-node stack |
 | Elastic OSS | 7.10.2 | Legacy Apache-2.0 release (frozen) |
 
 ## Data
