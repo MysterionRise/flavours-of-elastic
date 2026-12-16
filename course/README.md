@@ -46,7 +46,7 @@ Publishing: push a tag `course-vX.Y.Z`; the "Course slides" workflow attaches th
 ## Testing the Course
 
 Every Dev Tools snippet in the slides and exercises is executable and checked in CI on both tracks
-(Days 1-3: `elk-single` 8.19 and `elk-9` 9.5; Day 4: `elk-ml` 8.19 and `elk-ml-9` 9.5):
+(Days 1-3: `elk-single` 8.19 and `elk-9` 9.6; Day 4: `elk-ml` 8.19 and `elk-ml-9` 9.6):
 
 ```bash
 make course-test DAY=2 STACK=elk-9                        # fresh isolated stack, torn down afterwards
@@ -76,7 +76,7 @@ snippet still listed there fails the run too. The file does not exist while the 
 ## Updating Stack Versions
 
 Versions are bumped by hand (`renovate.json` is configured, but the Renovate app is not installed). Exact versions
-live only in `.env.example`; docs and decks cite minors (`8.19.x`, `9.5.x`).
+live only in `.env.example`; docs and decks cite minors (`8.19.x`, `9.6.x`).
 
 1. Edit the version in `.env.example` (`ELK_VERSION` stays on 8.x, `OPENSEARCH_VERSION` on 2.x, `ELK_OSS_VERSION`
    is frozen; a new major gets a new stack directory instead).
@@ -122,7 +122,7 @@ course/
 
 ## Before Day 4
 
-Day 4 runs on an ML stack (`elk-ml` for 8.19, `elk-ml-9` for 9.5) with two in-cluster models. Set it up the day
+Day 4 runs on an ML stack (`elk-ml` for 8.19, `elk-ml-9` for 9.6) with two in-cluster models. Set it up the day
 before, not in class:
 
 1. Give Docker ~10 GB of memory (Docker Desktop / Rancher Desktop settings). On Linux, also run

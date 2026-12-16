@@ -1,7 +1,7 @@
 # Architecture
 
 Flavours of Elastic is a reproducible local search playground plus a 4-day course lab, verified by CI on
-Elasticsearch 8.19 and 9.5 (see ADR 0008).
+Elasticsearch 8.19 and 9.6 (see ADR 0008).
 
 ## Search Path
 
@@ -34,7 +34,7 @@ flowchart LR
   Reg --> WS["scripts.with_stack"]
   Reg --> Plan["CI plan job<br/>(matrix)"]
   Plan --> Stacks["stacks: validate + smoke_data<br/>(load + evaluate with floors)"]
-  Plan --> Course["course: tests/course/run.py<br/>Days 1-3 x {8.19, 9.5}, Day 4 x {8.19, 9.5}"]
+  Plan --> Course["course: tests/course/run.py<br/>Days 1-3 x {8.19, 9.6}, Day 4 x {8.19, 9.6}"]
   Man["tests/course/manifest.yml"] --> Course
   Decks["course/*.md + solutions"] --> Course
 ```

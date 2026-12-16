@@ -10,7 +10,7 @@ paginate: true
 
 ## Day 4 — 4-Day Elasticsearch Course
 
-Elasticsearch 8.19 / 9.5 | dense_vector · E5 · ELSER · semantic_text · RRF
+Elasticsearch 8.19 / 9.6 | dense_vector · E5 · ELSER · semantic_text · RRF
 
 ---
 
@@ -37,7 +37,7 @@ Elasticsearch 8.19 / 9.5 | dense_vector · E5 · ELSER · semantic_text · RRF
 Today needs an **ML stack**: two nodes with ML roles and a trial licence (~10 GB Docker memory).
 
 ```bash
-# 8.19 track (on the 9.5 track: elk-9 -> elk-ml-9)
+# 8.19 track (on the 9.6 track: elk-9 -> elk-ml-9)
 docker compose -f docker/elk-single/docker-compose.yml --env-file .env down
 docker compose -f docker/elk-ml/docker-compose.yml --env-file .env up -d --wait
 ```
@@ -1011,4 +1011,4 @@ python -m search.rag --stage hybrid
 
 ## Congratulations on completing the course!
 
-4-Day Elasticsearch Course | Elasticsearch 8.19 / 9.5
+4-Day Elasticsearch Course | Elasticsearch 8.19 / 9.6

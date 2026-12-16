@@ -9,8 +9,9 @@ from `data/load_data.py --json`).
 - **Machine:** Apple M4 Pro laptop, macOS, Rancher Desktop (Docker 29.1) with 4 CPUs and 16 GB for the VM;
   arm64 images. Run on 2026-10-01.
 - **Stacks:** the compose files of this repository with their default limits (`ML_NODE_MEM_LIMIT=4g`), started in
-  isolated projects by `scripts.with_stack`; versions from `.env.example` (Elasticsearch 8.19.x and 9.5.x,
-  OpenSearch 3.9.x).
+  isolated projects by `scripts.with_stack`, on the versions `.env.example` pinned on that date (it has moved on
+  since). The load reports (`benchmarks/<stack>.load-movies.json`, `<stack>.load-embeddings.json`) record each
+  cluster's exact version in their `cluster` field; the evaluation reports (`<stack>.json`) do not carry it.
 - **Data:** the curated small sample, 200 movies (`--size small`); `movies-embeddings` with hash vectors, or E5 +
   ELSER on the ML stacks.
 - **Queries:** the 40 graded queries of `evaluation/movie_queries.yml` — 24 descriptive, 12 conceptual paraphrases,

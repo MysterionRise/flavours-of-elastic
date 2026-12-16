@@ -8,7 +8,7 @@ paginate: true
 
 # Day 3 Exercises: Indexing, Text Analysis & Aggregations
 
-**Stack:** `elk-single` (8.19) or `elk-9` (9.5) | **Duration:** ~85 minutes total | **Kibana Dev Tools:** `http://localhost:5601`
+**Stack:** `elk-single` (8.19) or `elk-9` (9.6) | **Duration:** ~85 minutes total | **Kibana Dev Tools:** `http://localhost:5601`
 
 ## Prerequisites
 

@@ -11,10 +11,10 @@ Flavours of Elastic is an educational repository for a **4-day Elasticsearch cou
 1. **Elastic Single** (8.19.x) - Beginner-friendly single-node, HTTP, auth, 4GB RAM
 2. **Elastic Stack** (8.19.x) - Production-like 2-node cluster, HTTPS + auth
 3. **Elastic ML** (8.19.x) - ML-enabled for ELSER/vector search, ~10GB Docker memory
-4. **Elastic 9** (9.5.x) - Next-gen single-node, HTTP, auth, 4GB RAM (9.x track of Elastic Single)
-5. **Elastic ML 9** (9.5.x) - 9.x track of Elastic ML: 2-node TLS cluster, trial license, ~10GB Docker memory
+4. **Elastic 9** (9.6.x) - Next-gen single-node, HTTP, auth, 4GB RAM (9.x track of Elastic Single)
+5. **Elastic ML 9** (9.6.x) - 9.x track of Elastic ML: 2-node TLS cluster, trial license, ~10GB Docker memory
 6. **OpenSearch** (2.19.x) - Open-source alternative with Dashboards, HTTPS + auth
-7. **OpenSearch 3** (3.9.x) - Next-gen 2-node cluster, HTTPS + auth
+7. **OpenSearch 3** (3.10.x) - Next-gen 2-node cluster, HTTPS + auth
 8. **Elasticsearch OSS** (7.10.2) - Legacy Apache-2.0 release, HTTP, no auth (frozen)
 
 ## Common Commands
@@ -208,7 +208,7 @@ enforces these rules in CI.
 ### Key Configuration
 
 Environment variables in `.env`:
-- `ELK_VERSION` (8.19.x), `ELK9_VERSION` (9.5.x), `OPENSEARCH_VERSION` (2.19.x), `OPENSEARCH3_VERSION` (3.9.x), `ELK_OSS_VERSION` (7.10.2, frozen) — exact patch versions live only in `.env.example`
+- `ELK_VERSION` (8.19.x), `ELK9_VERSION` (9.6.x), `OPENSEARCH_VERSION` (2.19.x), `OPENSEARCH3_VERSION` (3.10.x), `ELK_OSS_VERSION` (7.10.2, frozen) — exact patch versions live only in `.env.example`
 - `ELASTIC_PASSWORD`, `KIBANA_PASSWORD`, `OPENSEARCH_INITIAL_ADMIN_PASSWORD`
 
 ### Version Updates

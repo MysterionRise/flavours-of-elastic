@@ -8,7 +8,7 @@ paginate: true
 
 # Day 1 Solutions
 
-## Instructor answer key — checked in CI on Elasticsearch 8.19 and 9.5
+## Instructor answer key — checked in CI on Elasticsearch 8.19 and 9.6
 
 ---
 

@@ -10,7 +10,7 @@ paginate: true
 
 ## Day 1 — 4-Day Elasticsearch Course
 
-Elasticsearch 8.19 / 9.5 | Kibana | Docker
+Elasticsearch 8.19 / 9.6 | Kibana | Docker
 
 ---
 
