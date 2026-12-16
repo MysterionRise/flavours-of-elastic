@@ -580,7 +580,7 @@ GET /my-hybrid/_search
 }
 ```
 
-8.19 picks `int8_hnsw`; 9.5 picks `bbq_hnsw` with `rescore_vector.oversample: 3.0` (9.1+, 384+ dims). With
+8.19 picks `int8_hnsw`; 9.x picks `bbq_hnsw` with `rescore_vector.oversample: 3.0` (9.1+, 384+ dims). With
 `rescore_vector` the `int4_hnsw` search re-ranks 9 candidates with the float vectors, and Shawshank is back at #3 on
 8.19 too. An upgrade changes the default quantization of every index created without `index_options` — results
 (and memory) change silently, so set it explicitly.
