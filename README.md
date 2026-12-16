@@ -46,7 +46,7 @@ evaluation/floors.yml` turns the per-mode floors into a gate. Results per stack 
 - Retrieval: BM25, dense (offline hash vectors or in-cluster E5), ELSER and hybrid RRF. RRF uses the
   server-side retriever where the licence allows and client-side fusion elsewhere. Plus RAG with cited answers.
 - Evaluation: labelled queries, relevance and latency metrics, and per-mode quality floors enforced in CI.
-- Stacks: checked-in CSV data, Docker Compose for Elasticsearch 8.19/9.5 and OpenSearch 2/3, a stack registry
+- Stacks: checked-in CSV data, Docker Compose for Elasticsearch 8.19/9.6 and OpenSearch 2/3, a stack registry
   and Make targets.
 - Course: slides and exercises for a 4-day Elasticsearch course; every snippet runs in CI on both
   Elasticsearch tracks.
@@ -99,8 +99,8 @@ streamlit run apps/search_demo/Home.py
 | Elastic Single | 8.19.x | Default quick-start stack, HTTP, auth, low memory |
 | Elastic Stack | 8.19.x | Production-like 2-node cluster with TLS |
 | Elastic ML | 8.19.x | ELSER, `semantic_text`, ML exercises |
-| Elastic 9 | 9.5.x | 9.x track of Elastic Single |
-| Elastic ML 9 | 9.5.x | 9.x track of Elastic ML (Day 4) |
+| Elastic 9 | 9.6.x | 9.x track of Elastic Single |
+| Elastic ML 9 | 9.6.x | 9.x track of Elastic ML (Day 4) |
 | OpenSearch | 2.19.x | Open-source comparison stack |
 | OpenSearch 3 | 3.10.x | Next-gen OpenSearch 2-node stack |
 | Elastic OSS | 7.10.2 | Legacy Apache-2.0 release (frozen) |

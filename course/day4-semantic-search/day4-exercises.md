@@ -8,7 +8,7 @@ paginate: true
 
 # Day 4 Exercises: Vector Search, Semantic Search & Hybrid Search
 
-**Stack:** `elk-ml` (8.19) or `elk-ml-9` (9.5) | **Duration:** ~100 minutes total | **Kibana Dev Tools:** `http://localhost:5601`
+**Stack:** `elk-ml` (8.19) or `elk-ml-9` (9.6) | **Duration:** ~100 minutes total | **Kibana Dev Tools:** `http://localhost:5601`
 
 ## Prerequisites
 

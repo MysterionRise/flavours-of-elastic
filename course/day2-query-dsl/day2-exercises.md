@@ -8,7 +8,7 @@ paginate: true
 
 # Day 2 Exercises: Query DSL & ES|QL
 
-**Stack:** `elk-single` (8.19) or `elk-9` (9.5) | **Duration:** ~45 minutes total | **Kibana Dev Tools:** `http://localhost:5601`
+**Stack:** `elk-single` (8.19) or `elk-9` (9.6) | **Duration:** ~45 minutes total | **Kibana Dev Tools:** `http://localhost:5601`
 
 ## Prerequisites
 

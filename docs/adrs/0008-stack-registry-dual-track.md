@@ -8,7 +8,7 @@ Date: 2026-10
 `scripts/stacks.py` is the single source of truth for the Docker stacks (compose file, URL, credentials,
 version variable, licence, capabilities, course days). Validation, the CI matrix, `scripts.with_stack` and the
 data loader's `--stack` all read it, and tooling runs stacks in isolated `foe-<purpose>-<stack>` projects. The
-course runs on two tracks: Elasticsearch 8.19 (`elk-single`, `elk-ml`) and 9.5 (`elk-9`, `elk-ml-9`), and CI
+course runs on two tracks: Elasticsearch 8.19 (`elk-single`, `elk-ml`) and 9.6 (`elk-9`, `elk-ml-9`), and CI
 executes every Dev Tools snippet of every day on both (`tests/course/`).
 
 ## Rationale
@@ -22,6 +22,6 @@ executes every Dev Tools snippet of every day on both (`tests/course/`).
 
 - Course snippets must pass on both tracks; real differences are taught explicitly (`track=` annotations,
   `> **`9.x`**` callouts), e.g. vector `_source` exclusion and default quantization.
-- Docs cite minor versions only (`8.19.x`, `9.5.x`); exact versions live in `.env.example`, enforced
+- Docs cite minor versions only (`8.19.x`, `9.6.x`); exact versions live in `.env.example`, enforced
   by `scripts/check_doc_versions.py`.
 - A new stack is one registry entry plus a compose file; CI picks it up automatically.

@@ -10,7 +10,7 @@ paginate: true
 
 ## Day 3 — 4-Day Elasticsearch Course
 
-Elasticsearch 8.19 / 9.5 | Bulk API · Analyzers · Mappings · Aggregations · Nested/Join
+Elasticsearch 8.19 / 9.6 | Bulk API · Analyzers · Mappings · Aggregations · Nested/Join
 
 ---
 
@@ -1538,7 +1538,7 @@ docker compose -f docker/elk-single/docker-compose.yml --env-file .env down
 docker compose -f docker/elk-ml/docker-compose.yml --env-file .env up -d --wait
 ```
 
-- On the 9.5 track: stop `elk-9`, start `elk-ml-9`
+- On the 9.6 track: stop `elk-9`, start `elk-ml-9`
 - Needs 8 GB+ RAM for Docker; first start takes a few minutes
 - Linux only: `sudo sysctl -w vm.max_map_count=262144` first
 
