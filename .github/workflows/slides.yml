@@ -42,7 +42,7 @@ jobs:
           test "$rendered" -eq "$expected"
 
       - name: Upload PDFs
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: course-slides
           path: dist/slides/*.pdf
@@ -60,7 +60,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions/download-artifact@v8.0.1
+      - uses: actions/download-artifact@v8.0.2
         with:
           name: course-slides
           path: dist/slides
