@@ -26,7 +26,7 @@ foe-rag = "search.rag.cli:main"
 foe-validate = "validate:main"
 
 [dependency-groups]
-dev = ["pre-commit==4.6.2"]  # requirements-dev.txt
+dev = ["pre-commit==4.7.0"]  # requirements-dev.txt
 
 [tool.setuptools]
 # Run from a clone (`uv sync` installs it editable): the loaders read data/ next to the code.
